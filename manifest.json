@@ -1,21 +1,16 @@
 {
-    "name": "Vinod Bhat Portfolio",
-    "short_name": "VB Portfolio",
-    "description": "Full Stack Developer & DevOps Engineer Portfolio",
-    "start_url": "/",
-    "display": "standalone",
-    "background_color": "#ffffff",
-    "theme_color": "#007bff",
-    "icons": [
-      {
-        "src": "https://avatars.githubusercontent.com/u/51293918?s=192",
-        "sizes": "192x192",
-        "type": "image/png"
-      },
-      {
-        "src": "https://avatars.githubusercontent.com/u/51293918?s=512",
-        "sizes": "512x512",
-        "type": "image/png"
-      }
-    ]
-  }
+  "name": "Vinod Bhat Portfolio",
+  "short_name": "Vinod Bhat",
+  "description": "Portfolio of Vinod Bhat, software engineer in Mumbai",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0c2d38",
+  "theme_color": "#0c2d38",
+  "icons": [
+    {
+      "src": "img/avatar.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
