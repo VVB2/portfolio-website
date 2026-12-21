@@ -276,7 +276,7 @@
     help: function () {
       return ['ls           list apps', 'open <app>   open an app, e.g. open projects', 'cat <app>    print it here, e.g. cat skills',
         'resume       open the resume', 'contact      email, phone and profiles', 'theme        switch light and dark',
-        'clear        clear the screen', 'exit         close the terminal'].join('\n');
+        'play         play Stack Smash, a game about my work', 'clear        clear the screen', 'exit         close the terminal'].join('\n');
     },
     ls: function () { return names.join('  '); },
     open: function (id) {
@@ -291,6 +291,7 @@
     contact: function () {
       return $$('#about .links a').map(function (a) { return a.textContent.trim() + (a.protocol === 'https:' ? '  ' + a.href : ''); }).join('\n');
     },
+    play: function () { open('game'); return 'Opened Stack Smash.'; },
     whoami: function () { return 'guest, reading about Vinod Bhat, software engineer in Mumbai'; },
     theme: function () { flipTheme(); return 'Theme is now ' + root.dataset.theme + '.'; },
     clear: function () { out.textContent = ''; },
